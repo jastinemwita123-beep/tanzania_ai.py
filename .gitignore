@@ -1,0 +1,18 @@
+# Siri
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+
+# Database na data ya ndani
+*.db
+*.sqlite3
+data/
+
+# Mfumo
+.DS_Store
+*.log
