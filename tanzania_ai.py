@@ -56,7 +56,8 @@ SITE_YEAR     = datetime.now().year
 # Weka namba yako hapa (bila + wala 0 ya mwanzo), mfano: 255712345678
 WHATSAPP_NUMBER = os.environ.get("WHATSAPP_NUMBER", "255660342502")
 # Acha tupu: tovuti itatambua anwani yake yenyewe (simu au mtandaoni)
-SITE_URL = os.environ.get("SITE_URL", "").rstrip("/")
+SITE_URL = os.environ.get("SITE_URL", "https://tanzania-ai-py.onrender.com
+").rstrip("/")
 
 def log(msg):
     print(f"[{datetime.now().strftime('%H:%M:%S')}] {msg}", flush=True)
