@@ -54,7 +54,7 @@ SITE_YEAR     = datetime.now().year
 
 # ---------- MPYA: WhatsApp na anwani ya tovuti ----------
 # Weka namba yako hapa (bila + wala 0 ya mwanzo), mfano: 255712345678
-WHATSAPP_NUMBER = os.environ.get("WHATSAPP_NUMBER", "255700000000")
+WHATSAPP_NUMBER = os.environ.get("WHATSAPP_NUMBER", "255660342502")
 # Acha tupu: tovuti itatambua anwani yake yenyewe (simu au mtandaoni)
 SITE_URL = os.environ.get("SITE_URL", "").rstrip("/")
 
